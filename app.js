@@ -1,11 +1,11 @@
 (() => {
   const JUICES = [
-    { id: "sunrise", name: "Sunrise Squeeze", desc: "Jeruk sunkist · wortel · madu alami", price: 28000, category: "Immunity", emoji: "🍊", color: "#f4c27e", size: "250 ml", stock: 12, bestSeller: true, ingredients: "Jeruk sunkist, wortel, nanas.", calories: "118 kkal", sugar: "18 g alami", benefit: "Sumber vitamin C", storage: "Simpan 2–4°C, nikmati maksimal 3 hari." },
-    { id: "berry", name: "Berry Happy", desc: "Stroberi · blueberry · apel", price: 32000, category: "Skin Glow", emoji: "🍓", color: "#e9bec0", size: "250 ml", stock: 3, bestSeller: true, ingredients: "Stroberi, blueberry, apel merah.", calories: "126 kkal", sugar: "19 g alami", benefit: "Antioksidan dari buah", storage: "Simpan 2–4°C, nikmati maksimal 3 hari." },
-    { id: "green", name: "Green Goodness", desc: "Bayam · apel hijau · nanas", price: 30000, category: "Detox", emoji: "🥬", color: "#bdcf99", size: "250 ml", stock: 2, bestSeller: true, ingredients: "Bayam, apel hijau, nanas, lemon.", calories: "96 kkal", sugar: "14 g alami", benefit: "Serat dan sayuran hijau", storage: "Simpan 2–4°C, nikmati maksimal 3 hari." },
-    { id: "mango", name: "Mango Mellow", desc: "Mangga harum manis · jeruk", price: 29000, category: "Kids", emoji: "🥭", color: "#f0d48a", size: "250 ml", stock: 0, ingredients: "Mangga harum manis, jeruk.", calories: "132 kkal", sugar: "21 g alami", benefit: "Vitamin A dari mangga", storage: "Simpan 2–4°C, nikmati maksimal 3 hari." },
-    { id: "tropic", name: "Tropic Thunder", desc: "Nanas · mangga · markisa", price: 31000, category: "Energy", emoji: "🍍", color: "#edd39a", size: "250 ml", stock: 8, ingredients: "Nanas, mangga, markisa.", calories: "121 kkal", sugar: "17 g alami", benefit: "Buah tropis sumber energi", storage: "Simpan 2–4°C, nikmati maksimal 3 hari." },
-    { id: "blue", name: "Blueberry Bliss", desc: "Blueberry · pisang · oat milk", price: 35000, category: "Kids", emoji: "🫐", color: "#c5c2df", size: "250 ml", stock: 6, ingredients: "Blueberry, pisang, oat milk.", calories: "154 kkal", sugar: "16 g alami", benefit: "Serat dari buah dan oat", storage: "Simpan 2–4°C, nikmati maksimal 2 hari." },
+    { id: "sunrise", name: "Sunrise Squeeze", desc: "Jeruk sunkist · wortel · madu alami", price: 28000, category: "Immunity", emoji: "🍊", image: "assets/juice-citrus.jpg", color: "#f4c27e", size: "250 ml", stock: 12, bestSeller: true, ingredients: "Jeruk sunkist, wortel, nanas.", calories: "118 kkal", sugar: "18 g alami", benefit: "Sumber vitamin C", storage: "Simpan 2–4°C, nikmati maksimal 3 hari." },
+    { id: "berry", name: "Berry Happy", desc: "Stroberi · blueberry · apel", price: 32000, category: "Skin Glow", emoji: "🍓", image: "assets/juice-berry.jpg", color: "#e9bec0", size: "250 ml", stock: 3, bestSeller: true, ingredients: "Stroberi, blueberry, apel merah.", calories: "126 kkal", sugar: "19 g alami", benefit: "Antioksidan dari buah", storage: "Simpan 2–4°C, nikmati maksimal 3 hari." },
+    { id: "green", name: "Green Goodness", desc: "Bayam · apel hijau · nanas", price: 30000, category: "Detox", emoji: "🥬", image: "assets/juice-mix.jpg", color: "#bdcf99", size: "250 ml", stock: 2, bestSeller: true, ingredients: "Bayam, apel hijau, nanas, lemon.", calories: "96 kkal", sugar: "14 g alami", benefit: "Serat dan sayuran hijau", storage: "Simpan 2–4°C, nikmati maksimal 3 hari." },
+    { id: "mango", name: "Mango Mellow", desc: "Mangga harum manis · jeruk", price: 29000, category: "Kids", emoji: "🥭", image: "assets/juice-mango.jpg", color: "#f0d48a", size: "250 ml", stock: 0, ingredients: "Mangga harum manis, jeruk.", calories: "132 kkal", sugar: "21 g alami", benefit: "Vitamin A dari mangga", storage: "Simpan 2–4°C, nikmati maksimal 3 hari." },
+    { id: "tropic", name: "Tropic Thunder", desc: "Nanas · mangga · markisa", price: 31000, category: "Energy", emoji: "🍍", image: "assets/juice-orange.jpg", color: "#edd39a", size: "250 ml", stock: 8, ingredients: "Nanas, mangga, markisa.", calories: "121 kkal", sugar: "17 g alami", benefit: "Buah tropis sumber energi", storage: "Simpan 2–4°C, nikmati maksimal 3 hari." },
+    { id: "blue", name: "Blueberry Bliss", desc: "Blueberry · pisang · oat milk", price: 35000, category: "Kids", emoji: "🫐", image: "assets/juice-mix.jpg", color: "#c5c2df", size: "250 ml", stock: 6, ingredients: "Blueberry, pisang, oat milk.", calories: "154 kkal", sugar: "16 g alami", benefit: "Serat dari buah dan oat", storage: "Simpan 2–4°C, nikmati maksimal 2 hari." },
   ];
   const EXTRAS = [
     { id: "plan3", name: "Fresh Start · 3 hari", desc: "6 botol · 250 ml", price: 459000, emoji: "🍏", color: "#d9e8bc", stock: 20, size: "Paket 3 hari" },
@@ -166,13 +166,10 @@
       ? `<button type="button" data-preorder="${product.id}">Pre-order</button><button type="button" data-remind="${product.id}">Ingatkan</button>`
       : `<button type="button" data-add="${product.id}">Tambah +</button>`;
     return `<article class="product-card ${featured ? "featured-card" : ""}">
-      <div class="product-image" style="background:${product.color}">
+      <div class="product-image">
         <span class="product-badge">${safeText(product.category || "Paket")}</span>
         <span class="stock-status ${stock.className}">${stock.text}</span>
-        <span class="product-art art-${product.id}" aria-hidden="true">
-          <span class="product-fruit">${product.emoji}</span>
-          <span class="product-bottle"><i class="bottle-cap"></i><i class="bottle-liquid"></i><span class="bottle-label"><b>S.</b><small>FRESH<br>PRESS</small></span></span>
-        </span>
+        <img class="product-photo" src="${safeText(product.image)}" alt="${safeText(product.name)} cold-pressed juice" loading="lazy" decoding="async">
         <button class="add-product" type="button" data-detail="${product.id}" aria-label="Lihat detail ${safeText(product.name)}">↗</button>
       </div>
       <div class="product-info"><div><h3>${safeText(product.name)}</h3><p>${safeText(product.desc)}</p></div><strong class="product-price">${rupiah(product.price)}</strong></div>
@@ -221,7 +218,7 @@
     const noStock = stockFor(product.id) === 0;
     const facts = product.calories ? `<div class="detail-facts"><div><b>${safeText(product.calories)}</b><span>Kalori / botol</span></div><div><b>${safeText(product.sugar)}</b><span>Gula alami</span></div><div><b>${safeText(product.benefit)}</b><span>Kebaikan</span></div></div>` : "";
     byId("detailTitle").textContent = product.name;
-    byId("detailContent").innerHTML = `<div class="detail-hero"><div class="detail-art" style="background:${product.color}">${product.emoji}</div><div><div class="detail-price">${rupiah(product.price)} <small>· ${safeText(product.size)}</small></div><div class="detail-stock">${stock.text}</div><p class="detail-description">${safeText(product.desc)}. Dibuat fresh saat kamu pesan, tanpa gula tambahan atau pengawet.</p>${facts}</div></div>
+    byId("detailContent").innerHTML = `<div class="detail-hero"><div class="detail-art"><img src="${safeText(product.image || "assets/juice-hero.jpg")}" alt="${safeText(product.name)} cold-pressed juice" loading="lazy" decoding="async"></div><div><div class="detail-price">${rupiah(product.price)} <small>· ${safeText(product.size)}</small></div><div class="detail-stock">${stock.text}</div><p class="detail-description">${safeText(product.desc)}. Dibuat fresh saat kamu pesan, tanpa gula tambahan atau pengawet.</p>${facts}</div></div>
       <p class="detail-ingredients"><b>Komposisi:</b> ${safeText(product.ingredients || product.desc)}<br><b>Saran penyimpanan:</b> ${safeText(product.storage || "Simpan di lemari es.")}</p>
       <div class="detail-options"><label>Ukuran<select id="detailSize"><option value="250 ml">250 ml · ${rupiah(product.price)}</option><option value="500 ml">500 ml · ${rupiah(product.price + 18000)}</option><option value="1 L">1 L · ${rupiah(product.price + 62000)}</option></select></label><label>Racikan<select id="detailSweetness"><option value="Original">Original</option><option value="Extra citrus">Extra citrus</option><option value="Extra greens">Extra greens</option></select></label><label>Sajian<select id="detailIce"><option value="Dingin">Dingin</option><option value="Es terpisah">Es terpisah</option><option value="Tanpa es">Tanpa es</option></select></label><label>Booster<select id="detailBooster"><option value="none">Tanpa booster</option><option value="ginger">Jahe + Rp4.000</option><option value="chia">Chia + Rp5.000</option></select></label></div>
       ${noStock ? `<button class="primary-button" type="button" data-preorder="${product.id}">Pre-order untuk besok <span>↗</span></button>` : `<button class="primary-button" type="button" data-detail-add="${product.id}">Tambah ke keranjang <span>↗</span></button>`}
@@ -822,7 +819,8 @@
     if (!window.gsap || !window.ScrollTrigger || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     gsap.registerPlugin(ScrollTrigger);
     gsap.from(".hero-copy > *", { y: 23, opacity: 0, duration: .65, stagger: .1, ease: "power2.out", delay: .12 });
-    gsap.from(".hero-stage .fruit-icon,.hero-stage .juice-glass", { y: 29, opacity: 0, duration: .8, stagger: .1, ease: "back.out(1.3)", delay: .25 });
+    gsap.from(".hero-photo", { scale: 1.06, opacity: 0, duration: 1, ease: "power2.out", delay: .2 });
+    gsap.from(".photo-stamp", { y: 18, opacity: 0, duration: .65, ease: "back.out(1.4)", delay: .65 });
     gsap.utils.toArray(".parallax-layer").forEach((layer) => {
       const speed = Number(layer.dataset.speed) || .1;
       const section = layer.closest(".hero,.education-art") || document.querySelector(".hero");

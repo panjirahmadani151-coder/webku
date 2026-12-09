@@ -2,6 +2,8 @@
 
 Website mobile-first untuk toko cold-pressed juice: katalog dan detail nutrisi, stok demo, paket cleanse, keranjang, kupon, checkout empat tahap, jadwal pengiriman, struk cetak, pelacakan, dark mode, dan animasi GSAP/ScrollTrigger.
 
+Foto produk dan hero disimpan lokal di `assets/` agar tetap tampil tanpa meminta gambar dari server eksternal saat situs dibuka. Foto bersumber dari Unsplash; periksa ulang lisensi dan ketentuan penggunaan foto sebelum situs dipublikasikan.
+
 ## Menjalankan
 
 Buka `index.html` atau jalankan server statis:
