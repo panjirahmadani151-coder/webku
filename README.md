@@ -1,9 +1,19 @@
 # Sari Segar
 
-Website toko jus responsif dengan katalog produk, keranjang, checkout, struk yang dapat dicetak, dan riwayat pembelian.
+Website mobile-first untuk toko cold-pressed juice: katalog dan detail nutrisi, stok demo, paket cleanse, keranjang, kupon, checkout empat tahap, jadwal pengiriman, struk cetak, pelacakan, dark mode, dan animasi GSAP/ScrollTrigger.
 
 ## Menjalankan
 
-Buka `index.html` di browser atau jalankan server statis dari folder proyek, misalnya `python3 -m http.server 8000`.
+Buka `index.html` atau jalankan server statis:
 
-Pesanan disimpan di `localStorage` browser sehingga tetap tersedia setelah halaman dimuat ulang dan tersinkron antar-tab pada browser yang sama. Data ini tidak dibagikan antarperangkat atau browser; untuk itu dibutuhkan backend/database. Animasi memakai GSAP dan ScrollTrigger dari CDN.
+```sh
+python3 -m http.server 8000
+```
+
+## Sebelum dipublikasikan
+
+- Isi `WHATSAPP_BUSINESS_NUMBER` di `app.js` dengan nomor bisnis format internasional tanpa tanda `+`. Tombol WhatsApp sengaja meminta konfigurasi jika nomor belum diisi.
+- Ganti contoh testimoni, harga, komposisi/nilai gizi, stok, area, alamat outlet, jam operasional, dan tautan sosial dengan data bisnis yang benar.
+- Checkout, status stok, lokasi, dan countdown saat ini adalah demo sisi browser. Pembayaran, geofencing presisi, sinkronisasi antarperangkat, dan status kurir memerlukan backend/API dan integrasi penyedia terkait.
+
+Keranjang, draft checkout, preferensi tema, permintaan pengingat, stok demo, dan pesanan disimpan di `localStorage`. Data bertahan setelah refresh dan tersinkron antar-tab pada browser/origin yang sama, tetapi bukan database pelanggan bersama.

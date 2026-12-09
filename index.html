@@ -3,94 +3,229 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f8f8ef">
-    <meta name="description" content="Jus buah segar, dibuat penuh cinta dari buah pilihan. Pesan jus favoritmu di Sari Segar.">
-    <title>Sari Segar — Jus Baik, Mood Naik</title>
+    <meta name="theme-color" content="#f6f7ee">
+    <meta name="description" content="Sari Segar — cold-pressed juice dari buah dan sayur segar, tanpa gula tambahan dan pengawet.">
+    <title>Sari Segar — Fresh juice, feel-good days</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <div class="announcement"><span>Buah segar, mood lebih segar</span><span class="announcement-dot">✳</span><span>Gratis ongkir untuk pesanan di atas Rp75.000</span></div>
+    <div class="topline">
+      <span>100% BUAH ASLI · NO ADDED SUGAR</span>
+      <span class="topline-center">Gratis ongkir untuk pesanan di atas Rp75.000</span>
+      <button id="historyNav" class="topline-history">Lacak pesanan ↗</button>
+    </div>
     <header class="site-header">
-      <a class="brand" href="#" aria-label="Sari Segar, beranda"><span class="brand-mark">s<span>.</span></span><span>Sari Segar<small>JUICE BAR & KITCHEN</small></span></a>
-      <nav class="desktop-nav" aria-label="Navigasi utama"><a href="#menu">Menu</a><a href="#cerita">Cerita kami</a><button class="nav-link" id="historyNav">Riwayat</button></nav>
-      <div class="header-actions"><button class="history-icon" id="historyIcon" aria-label="Lihat riwayat pembelian">↺</button><button class="cart-button" id="openCart"><span>Keranjang</span><span class="cart-count" id="cartCount">0</span></button><button class="mobile-menu" id="mobileHistory" aria-label="Riwayat pembelian">↺</button></div>
+      <a class="brand" href="#" aria-label="Sari Segar, beranda">
+        <span class="brand-symbol">S<span>✳</span></span>
+        <span class="brand-name">sari<span>segar</span><small>COLD-PRESSED JUICE BAR</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a href="#menu">Menu</a><a href="#paket">Paket cleanse</a><a href="#cerita">Cerita kami</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Aktifkan mode gelap">◐</button>
+        <button class="history-icon" id="historyIcon" aria-label="Lacak pesanan">↺</button>
+        <button class="cart-button" id="openCart"><span>Keranjang</span><span class="cart-count" id="cartCount">0</span></button>
+        <button class="mobile-menu" id="mobileHistory" aria-label="Lacak pesanan">↺</button>
+      </div>
     </header>
 
     <main>
       <section class="hero">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-star">✳</span> FRESHLY PRESSED, DAILY</div>
-          <h1>Jus baik,<br><em>mood naik.</em></h1>
-          <p>Buah pilihan, diperas segar, langsung untukmu. Satu teguk kecil untuk hari yang jauh lebih cerah.</p>
-          <a class="primary-button" href="#menu">Cari jus favorit <span>↗</span></a>
-          <div class="hero-note"><span class="avatar-stack"><i>🍊</i><i>🍓</i><i>🍋</i></span><span><b>2.000+</b> hari yang lebih segar</span></div>
+          <div class="hero-kicker"><span class="live-dot"></span> DIPERAS SEGAR SETIAP HARI</div>
+          <h1>Segar yang<br><em>terasa.</em></h1>
+          <p>Cold-pressed dari buah dan sayur pilihan. Tanpa gula tambahan, tanpa pengawet—cuma kebaikan asli dalam setiap botol.</p>
+          <div class="hero-actions"><a class="hero-cta" href="#menu">Pesan sekarang <b>↗</b></a><a class="hero-secondary" href="#menu">Lihat menu <span>↓</span></a></div>
+          <div class="hero-trust"><div class="trust-faces"><span>🍊</span><span>🥬</span><span>🍓</span></div><span><b>Cold-pressed</b> tanpa gula tambahan</span><span class="trust-divider"></span><span>✳ Dibuat saat dipesan</span></div>
         </div>
-        <div class="hero-art" aria-label="Aneka buah segar dan jus jeruk">
-          <div class="hero-sun parallax-layer" data-speed="0.08"></div>
-          <div class="hero-orbit orbit-one parallax-layer" data-speed="0.13"></div>
-          <div class="hero-orbit orbit-two parallax-layer" data-speed="0.18"></div>
-          <div class="fruit fruit-orange parallax-layer" data-speed="0.28">🍊</div>
-          <div class="fruit fruit-strawberry parallax-layer" data-speed="0.34">🍓</div>
-          <div class="fruit fruit-lemon parallax-layer" data-speed="0.22">🍋</div>
-          <div class="fruit fruit-leaf parallax-layer" data-speed="0.17">🌿</div>
-          <div class="juice-glass parallax-layer" data-speed="0.1"><div class="straw"></div><div class="glass-lid"></div><div class="juice"><span>✳</span></div><div class="glass-shine"></div></div>
-          <span class="art-caption caption-top">100% buah asli</span><span class="art-caption caption-bottom">Dibuat dengan cinta ♡</span>
-          <div class="hero-sticker">FRESH<br><span>EVERY</span><br>DAY!</div>
+        <div class="hero-stage" aria-label="Ilustrasi jus cold-pressed dan buah segar">
+          <div class="stage-sun parallax-layer" data-speed="0.08"></div>
+          <div class="stage-ring ring-back parallax-layer" data-speed="0.12"></div>
+          <div class="stage-ring ring-front parallax-layer" data-speed="0.18"></div>
+          <div class="stage-note note-top">FRESH<br><b>EVERY DAY</b></div>
+          <div class="fruit-icon fruit-orange parallax-layer" data-speed="0.31">🍊</div>
+          <div class="fruit-icon fruit-strawberry parallax-layer" data-speed="0.38">🍓</div>
+          <div class="fruit-icon fruit-lemon parallax-layer" data-speed="0.24">🍋</div>
+          <div class="fruit-icon fruit-kiwi parallax-layer" data-speed="0.29">🥝</div>
+          <div class="fruit-icon fruit-leaf parallax-layer" data-speed="0.2">🌿</div>
+          <div class="juice-glass parallax-layer" data-speed="0.1"><div class="straw"></div><div class="cup-lid"></div><div class="cup-liquid"><span class="liquid-star">✳</span></div><div class="cup-shine"></div><span class="cup-brand">SARI<br>SEGAR</span></div>
+          <span class="stage-caption">DARI ALAM, UNTUK KAMU.</span>
         </div>
-        <div class="hero-bottom"><span>SEGAR • LOKAL • PENUH KEBAIKAN</span><span>SCROLL UNTUK JELAJAHI ↓</span></div>
+        <a class="scroll-cue" href="#keunggulan"><span></span> KENALI KESEGARANNYA</a>
       </section>
 
-      <section class="promise-strip" aria-label="Keunggulan Sari Segar"><div><span>✳</span> Tanpa pengawet</div><div><span>✳</span> Buah pilihan lokal</div><div><span>✳</span> Dibuat saat dipesan</div><div><span>✳</span> 100% mood booster</div></section>
+      <section class="value-strip" id="keunggulan">
+        <div><span>✳</span><b>100% buah & sayur</b><small>Bahan asli, rasa maksimal</small></div>
+        <div><span>✳</span><b>Cold-pressed</b><small>Nutrisi terjaga alami</small></div>
+        <div><span>✳</span><b>Tanpa gula tambahan</b><small>Manis alami dari buah</small></div>
+        <div><span>✳</span><b>Dikirim terjadwal</b><small>Segar sampai di rumah</small></div>
+      </section>
+
+      <section class="best-section section-wrap">
+        <div class="section-heading">
+          <div><div class="eyebrow"><span>01</span> PALING DISUKA</div><h2>Mulai dari<br><em>yang favorit.</em></h2></div>
+          <a class="text-link" href="#menu">Jelajahi semua menu <span>↗</span></a>
+        </div>
+        <div class="product-grid best-grid" id="bestSellerGrid"></div>
+      </section>
 
       <section class="menu-section section-wrap" id="menu">
-        <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-star">✳</span> GOOD STUFF, RIGHT HERE</div><h2>Yang segar-segar <em>buat kamu.</em></h2></div><p>Dibuat fresh setelah kamu pesan.<br>Karena kamu pantas dapat yang terbaik.</p></div>
-        <div class="filter-row" role="group" aria-label="Filter menu"><button class="filter-chip active" data-filter="Semua">Semua menu <span>06</span></button><button class="filter-chip" data-filter="Best seller">Best seller</button><button class="filter-chip" data-filter="Jus buah">Jus buah</button><button class="filter-chip" data-filter="Smoothie">Smoothie</button></div>
-        <div class="product-grid" id="productGrid"></div>
+        <div class="section-heading">
+          <div><div class="eyebrow"><span>02</span> MENU SARI SEGAR</div><h2>Pilih sesuai<br><em>kebutuhanmu.</em></h2></div>
+          <div class="menu-intro"><p>Disiapkan fresh setelah kamu pesan.<br>Temukan racikan yang pas untuk hari ini.</p><span id="catalogUpdated">KATALOG DIPERBARUI LANGSUNG</span></div>
+        </div>
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="#">Beranda</a><span>›</span><span>Menu jus</span></nav>
+        <div class="filter-row" role="group" aria-label="Filter kategori jus">
+          <button class="filter-chip active" data-filter="Semua">Semua</button>
+          <button class="filter-chip" data-filter="Detox">Detox</button>
+          <button class="filter-chip" data-filter="Immunity">Immunity</button>
+          <button class="filter-chip" data-filter="Skin Glow">Skin glow</button>
+          <button class="filter-chip" data-filter="Energy">Energy</button>
+          <button class="filter-chip" data-filter="Kids">Kids</button>
+        </div>
+        <div class="product-grid catalog-grid" id="productGrid"></div>
+        <div class="catalog-refresh"><span>Info stok diperbarui otomatis di browser ini.</span><button id="refreshCatalog">↻ Perbarui katalog</button></div>
       </section>
 
-      <section class="story-section" id="cerita">
-        <div class="story-photo"><div class="story-photo-inner"></div><span class="story-seal">GOOD<br>FOR YOU<br><b>✳</b></span></div>
-        <div class="story-copy"><div class="eyebrow"><span class="eyebrow-star">✳</span> BUKAN SEKADAR JUS</div><h2>Dari kebun lokal,<br><em>buat harimu.</em></h2><p>Kami percaya hal baik dimulai dari bahan yang baik. Itu sebabnya setiap buah kami pilih langsung dari petani lokal, lalu diolah segar tanpa tambahan yang tidak perlu.</p><div class="story-stats"><div><strong>100<span>%</span></strong><small>buah asli</small></div><div><strong>0<span>%</span></strong><small>bahan pengawet</small></div><div><strong>1<span>×</span></strong><small>dibuat saat dipesan</small></div></div><a class="text-link" href="#menu">Temukan kesegaranmu <span>↗</span></a></div>
+      <section class="subscription-section" id="paket">
+        <div class="subscription-copy">
+          <div class="eyebrow"><span>03</span> RESET, REFRESH, REPEAT</div>
+          <h2>Kasih jeda.<br><em>Rasain bedanya.</em></h2>
+          <p>Program cleanse praktis dengan jadwal minum yang mudah diikuti. Pilih durasi, kami siapkan jus segar untuk menemani harimu.</p>
+          <button class="quiz-button" id="openQuiz">Bantu pilih paketku <span>↗</span></button>
+          <div class="subscription-footnote">* Program ini bukan pengganti saran medis atau pola makan seimbang.</div>
+        </div>
+        <div class="plan-grid">
+          <article class="plan-card plan-three"><div class="plan-top"><span>COBA DULU</span><span>03 HARI</span></div><div class="plan-fruit">🍏 🍊 🥬</div><h3>Fresh Start</h3><p>6 botol · 250 ml per hari<br>Kenalan dengan cold-pressed.</p><div class="plan-price">Rp459.000</div><label class="recurring-option"><input type="checkbox" data-recurring="plan3"> Jadikan paket mingguan</label><button data-plan="plan3">Pilih paket <span>↗</span></button></article>
+          <article class="plan-card plan-seven"><div class="plan-top"><span class="plan-popular">PALING HEMAT</span><span>07 HARI</span></div><div class="plan-fruit">🍋 🍍 🍓</div><h3>Full Reset</h3><p>14 botol · 250 ml per hari<br>Kesegaran untuk seminggu.</p><div class="plan-price">Rp999.000</div><label class="recurring-option"><input type="checkbox" data-recurring="plan7"> Jadikan paket mingguan</label><button data-plan="plan7">Pilih paket <span>↗</span></button></article>
+        </div>
       </section>
 
-      <section class="quote-section"><span class="quote-spark">✳</span><p>“A little sip of sunshine<br>in the middle of your day.”</p><span class="quote-caption">SIP SLOW, FEEL GOOD.</span></section>
+      <section class="routine-section">
+        <div><div class="eyebrow"><span>PROGRAM 3 HARI</span></div><h2>Ritme ringan,<br><em>rasa nyaman.</em></h2><p>Ikuti panduan minum yang fleksibel. Dengarkan tubuhmu dan tetap nikmati makanan seimbang.</p></div>
+        <div class="routine-timeline">
+          <div><span>08.00</span><i>01</i><p><b>Mulai dengan citrus</b><br>Buah segar untuk awali pagi.</p></div>
+          <div><span>11.00</span><i>02</i><p><b>Tambah sayur hijau</b><br>Sip pelan di sela aktivitas.</p></div>
+          <div><span>15.00</span><i>03</i><p><b>Warna-warni sore</b><br>Jus pilihanmu, tanpa terburu-buru.</p></div>
+        </div>
+      </section>
+
+      <section class="social-proof section-wrap">
+        <div class="section-heading"><div><div class="eyebrow"><span>04</span> CONTOH TESTIMONI · GANTI SEBELUM PUBLIKASI</div><h2>Good juice,<br><em>good words.</em></h2></div><span class="review-score">Ulasan contoh</span></div>
+        <div class="review-grid">
+          <blockquote><div class="stars">★★★★★</div><p>“Rasanya fresh banget, nggak kemanisan. Pengirimannya juga sesuai jadwal.”</p><footer><b>Rani P.</b><span>Pelanggan sejak 2025</span></footer></blockquote>
+          <blockquote><div class="stars">★★★★★</div><p>“Paket 3 harinya praktis buat dibawa kerja. Green Goodness jadi favorit!”</p><footer><b>Dimas A.</b><span>Pelanggan terverifikasi</span></footer></blockquote>
+          <blockquote><div class="stars">★★★★★</div><p>“Anak-anak suka Mango Mellow. Senang ada pilihan tanpa gula tambahan.”</p><footer><b>Sarah M.</b><span>Pelanggan terverifikasi</span></footer></blockquote>
+        </div>
+      </section>
+
+      <section class="education-section" id="edukasi">
+        <div class="education-art"><span>🥕</span><span>🍊</span><span>🥬</span><b>GOOD TO<br>KNOW ✳</b></div>
+        <div class="education-copy"><div class="eyebrow"><span>05</span> CATATAN SEGAR</div><h2>Cold-pressed,<br><em>bedanya apa?</em></h2><p>Teknik cold-press menggunakan tekanan hidrolik tanpa panas berlebih. Hasilnya jus dengan rasa alami dari bahan segar—tetap nikmati sebagai bagian dari pola makan seimbang.</p><a class="text-link" href="#faq">Baca panduan singkat <span>↗</span></a></div>
+      </section>
+
+      <section class="faq-section section-wrap" id="faq">
+        <div><div class="eyebrow"><span>06</span> PERTANYAAN UMUM</div><h2>Yang sering<br><em>ditanyakan.</em></h2></div>
+        <div class="faq-list">
+          <details><summary>Berapa lama jus bisa disimpan?<span>+</span></summary><p>Simpan selalu di lemari es bersuhu 2–4°C dan nikmati secepatnya. Sebagai panduan, konsumsi maksimal 3 hari setelah diterima. Ikuti label pada botol.</p></details>
+          <details><summary>Apakah jus memakai gula tambahan?<span>+</span></summary><p>Tidak. Rasa manis berasal dari buah. Kandungan gula alami tetap ada dan dapat berbeda sesuai bahan.</p></details>
+          <details><summary>Apakah paket cleanse cocok untuk semua orang?<span>+</span></summary><p>Paket bukan pengganti makanan atau saran medis. Jika memiliki kondisi kesehatan khusus, sedang hamil, atau minum obat rutin, konsultasikan dengan tenaga kesehatan.</p></details>
+          <details><summary>Area pengiriman mencakup mana saja?<span>+</span></summary><p>Pilih area layanan saat checkout. Titik lokasi dapat digunakan untuk memeriksa jangkauan secara perkiraan; konfirmasi akhir dilakukan sebelum pesanan diproses.</p></details>
+        </div>
+      </section>
     </main>
-    <footer><a class="brand footer-brand" href="#"><span class="brand-mark">s<span>.</span></span><span>Sari Segar<small>JUICE BAR & KITCHEN</small></span></a><span>Segar dari alam, baik untuk harimu. © 2026 Sari Segar</span><a href="#menu">Balik ke atas ↑</a></footer>
 
-    <div class="overlay" id="overlay"></div>
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand-block"><a class="brand footer-brand" href="#"><span class="brand-symbol">S<span>✳</span></span><span class="brand-name">sari<span>segar</span><small>COLD-PRESSED JUICE BAR</small></span></a><p>Buah segar. Racikan jujur.<br>Untuk hari yang terasa lebih baik.</p><div class="social-links"><a href="#kontak">Instagram</a><a href="#kontak">TikTok</a></div></div>
+        <div><h3>Jelajahi</h3><a href="#menu">Menu jus</a><a href="#paket">Paket cleanse</a><a href="#cerita">Tentang kami</a><a href="#edukasi">Catatan segar</a></div>
+        <div><h3>Kunjungi kami</h3><p>Senin–Sabtu<br>08.00–18.00 WIB</p><p>Lokasi contoh<br>Jakarta Selatan</p><a href="#kontak">Petunjuk arah ↗</a></div>
+        <div id="kontak"><h3>Butuh bantuan?</h3><a href="#faq">FAQ</a><a href="#privacyPolicy">Kebijakan privasi</a><a href="#termsConditions">Syarat & ketentuan</a><a href="mailto:halo@sarisegar.example">halo@sarisegar.example</a></div>
+      </div>
+      <div class="footer-legal">
+        <details id="privacyPolicy"><summary>Kebijakan privasi</summary><p>Nama, nomor kontak, alamat, dan pesanan disimpan di localStorage browser pada perangkat ini. Versi demo tidak mengirim data ke server. Hapus data situs di pengaturan browser untuk menghapus riwayat lokal.</p></details>
+        <details id="termsConditions"><summary>Syarat & ketentuan</summary><p>Harga, stok, area, outlet, ulasan, dan nutrisi di situs ini adalah data contoh. Checkout tidak memproses pembayaran atau menjadwalkan kurir sungguhan. Paket mingguan hanya preferensi demo, bukan perpanjangan otomatis.</p></details>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Sari Segar. Demo toko online.</span><span>Data pesanan tersimpan lokal di browser ini.</span><a href="#">Kembali ke atas ↑</a></div>
+    </footer>
+
+    <a class="whatsapp-float" id="whatsappButton" href="#kontak" aria-label="Hubungi Sari Segar via WhatsApp"><span>◉</span><b>Chat WhatsApp</b></a>
+    <div class="mobile-cart-bar" id="mobileCartBar"><div><span id="mobileCartCount">0 item</span><b id="mobileCartTotal">Rp0</b></div><button id="mobileOpenCart">Lihat keranjang <span>↗</span></button></div>
+
     <aside class="cart-panel" id="cartPanel" aria-label="Keranjang belanja" aria-hidden="true">
-      <div class="panel-heading"><div><span class="eyebrow">YOUR GOOD STUFF</span><h2>Keranjang <span id="cartHeadingCount">(0)</span></h2></div><button class="close-button" data-close aria-label="Tutup">×</button></div>
+      <div class="panel-heading"><div><span class="eyebrow">KERANJANG KAMU</span><h2>Siap yang segar? <span id="cartHeadingCount">(0)</span></h2></div><button class="close-button" data-close aria-label="Tutup">×</button></div>
       <div class="cart-items" id="cartItems"></div>
-      <div class="cart-footer"><div class="subtotal-line"><span>Subtotal</span><strong id="cartSubtotal">Rp0</strong></div><p class="shipping-note">Ongkir dihitung gratis untuk pesanan di atas Rp75.000.</p><button class="primary-button checkout-button" id="checkoutButton">Lanjut checkout <span>↗</span></button></div>
+      <div class="cart-promo"><label for="promoCode">Punya kode promo?</label><div><input id="promoCode" placeholder="Contoh: SEGAR10" maxlength="24"><button id="applyPromo">Pakai</button></div><span id="promoMessage"></span></div>
+      <div class="shipping-progress"><div class="shipping-progress-copy" id="shippingProgressCopy">Belanja lagi untuk gratis ongkir</div><div class="shipping-track"><span id="shippingProgressBar"></span></div></div>
+      <div class="cart-upsell"><span>✳</span><div><b>Tambah cooler bag</b><small>Jus tetap dingin selama perjalanan.</small></div><button id="addCoolerBag" aria-label="Tambah cooler bag">+ Rp8.000</button></div>
+      <div class="cart-footer"><div class="cart-totals" id="cartTotals"></div><button class="primary-button checkout-button" id="checkoutButton">Lanjut checkout <span>↗</span></button></div>
     </aside>
 
-    <section class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" aria-hidden="true">
-      <div class="modal-heading"><div><span class="eyebrow">SATU LANGKAH LAGI</span><h2 id="checkoutTitle">Biar kami antar.</h2></div><button class="close-button" data-close aria-label="Tutup">×</button></div>
+    <section class="modal detail-modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle" aria-hidden="true">
+      <div class="modal-heading"><div><span class="eyebrow">DETAIL PRODUK</span><h2 id="detailTitle">Jus segar</h2></div><button class="close-button" data-close aria-label="Tutup">×</button></div>
+      <div id="detailContent"></div>
+    </section>
+
+    <section class="modal checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" aria-hidden="true">
+      <div class="modal-heading"><div><span class="eyebrow">CHECKOUT AMAN & PRAKTIS</span><h2 id="checkoutTitle">Pesanan kamu.</h2></div><button class="close-button" data-close aria-label="Tutup">×</button></div>
+      <div class="checkout-progress" id="checkoutProgress"></div>
       <form id="checkoutForm">
-        <label>Nama lengkap<input name="name" autocomplete="name" placeholder="Contoh: Naya Putri" required maxlength="60"></label>
-        <label>Nomor WhatsApp<input name="phone" type="tel" autocomplete="tel" placeholder="08xxxxxxxxxx" required minlength="9" maxlength="16"></label>
-        <label>Alamat pengantaran<textarea name="address" autocomplete="street-address" placeholder="Nama jalan, nomor rumah, kecamatan..." required maxlength="240" rows="3"></textarea></label>
-        <div class="checkout-summary"><span>Total pembayaran</span><strong id="checkoutTotal">Rp0</strong></div>
-        <button class="primary-button checkout-button" type="submit">Buat pesanan <span>↗</span></button>
-        <p class="form-note">Data pelanggan dan pesanan tersimpan di browser ini.</p>
+        <section class="checkout-step" data-step="0">
+          <h3>Kenalan dulu, yuk.</h3><p>Checkout sebagai tamu—nggak perlu bikin akun.</p>
+          <label>Nama lengkap<input id="customerName" name="name" autocomplete="name" placeholder="Nama penerima" required data-step-required="true" maxlength="60"></label>
+          <label>Nomor WhatsApp<input id="customerPhone" name="phone" type="tel" autocomplete="tel" placeholder="08xxxxxxxxxx" required data-step-required="true" minlength="9" maxlength="16"></label>
+        </section>
+        <section class="checkout-step" data-step="1" hidden>
+          <h3>Mau dikirim ke mana?</h3><p>Pilih area layanan atau ambil sendiri di outlet.</p>
+          <label>Alamat lengkap<textarea id="customerAddress" name="address" autocomplete="street-address" placeholder="Jalan, nomor rumah, kelurahan..." required data-step-required="true" maxlength="240" rows="2"></textarea></label>
+          <label>Area layanan<select id="serviceArea" name="area" required data-step-required="true"><option value="">Pilih area pengantaran</option><option value="Jakarta Selatan">Jakarta Selatan</option><option value="Jakarta Pusat">Jakarta Pusat</option><option value="Jakarta Timur">Jakarta Timur</option><option value="Jakarta Barat">Jakarta Barat</option><option value="Jakarta Utara">Jakarta Utara</option><option value="Depok">Depok</option><option value="Tangerang Selatan">Tangerang Selatan</option><option value="Bekasi">Bekasi</option></select></label>
+          <button class="location-button" type="button" id="useLocation">◎ Gunakan lokasi saya</button><span class="location-feedback" id="locationFeedback">Lokasi hanya digunakan untuk perkiraan jangkauan.</span>
+          <fieldset class="delivery-options"><legend>Metode pengantaran</legend><label><input type="radio" name="deliveryMethod" value="Instant Delivery" checked><span><b>Instant</b><small>± 1–2 jam · Rp20.000</small></span></label><label><input type="radio" name="deliveryMethod" value="Same-Day Delivery"><span><b>Same-day</b><small>Pilih slot waktu · Rp12.000</small></span></label><label><input type="radio" name="deliveryMethod" value="Self Pick-Up"><span><b>Ambil sendiri</b><small>Outlet Jakarta Selatan · Gratis</small></span></label></fieldset>
+          <label>Catatan untuk dapur<textarea id="kitchenNote" name="kitchenNote" placeholder="Contoh: booster jahe dipisah" maxlength="150" rows="2"></textarea></label>
+          <label>Catatan untuk kurir<textarea id="courierNote" name="courierNote" placeholder="Contoh: titip ke resepsionis" maxlength="150" rows="2"></textarea></label>
+        </section>
+        <section class="checkout-step" data-step="2" hidden>
+          <h3>Pilih waktu yang pas.</h3><p>Slot hari ini tersedia sebelum pukul 14.00 WIB.</p>
+          <label>Tanggal pengiriman<input id="deliveryDate" name="deliveryDate" type="date" required data-step-required="true"></label>
+          <label>Sesi pengantaran<select id="deliverySlot" name="deliverySlot" required data-step-required="true"><option value="">Pilih sesi</option><option value="Pagi 08.00–10.00">Pagi · 08.00–10.00</option><option value="Siang 12.00–14.00">Siang · 12.00–14.00</option><option value="Sore 16.00–18.00">Sore · 16.00–18.00</option></select></label>
+          <div class="cutoff-note" id="cutoffNote"></div>
+        </section>
+        <section class="checkout-step" data-step="3" hidden>
+          <h3>Tinggal satu langkah.</h3><p>Pilih metode pembayaran. Konfirmasi pembayaran aktual perlu diproses oleh penyedia pembayaran.</p>
+          <fieldset class="payment-options"><legend>Metode pembayaran</legend><label><input type="radio" name="paymentMethod" value="QRIS" checked><span>QRIS</span></label><label><input type="radio" name="paymentMethod" value="E-Wallet"><span>E-wallet</span></label><label><input type="radio" name="paymentMethod" value="Virtual Account"><span>Virtual Account</span></label><label><input type="radio" name="paymentMethod" value="Transfer Bank"><span>Transfer bank</span></label><label><input type="radio" name="paymentMethod" value="Bayar di outlet"><span>Bayar di outlet</span></label></fieldset>
+          <div class="checkout-review" id="checkoutReview"></div>
+          <div class="checkout-total" id="checkoutTotal"></div>
+        </section>
+        <div class="checkout-controls"><button class="secondary-button" id="checkoutBack" type="button" hidden>Kembali</button><button class="primary-button" id="checkoutNext" type="button">Lanjut <span>→</span></button><button class="primary-button" id="submitOrder" type="submit" hidden>Konfirmasi pesanan <span>↗</span></button></div>
+        <p class="form-note">Pesanan demo disimpan di browser ini; pembayaran belum diproses secara online.</p>
       </form>
     </section>
 
+    <section class="modal quiz-modal" id="quizModal" role="dialog" aria-modal="true" aria-labelledby="quizTitle" aria-hidden="true">
+      <div class="modal-heading"><div><span class="eyebrow">REKOMENDASI SINGKAT</span><h2 id="quizTitle">Apa tujuanmu?</h2></div><button class="close-button" data-close aria-label="Tutup">×</button></div>
+      <p class="quiz-intro">Pilih yang paling kamu cari. Kami bantu pilihkan menu untuk dicoba.</p>
+      <div class="quiz-options"><button data-goal="Detox">Lebih banyak sayur 🥬</button><button data-goal="Immunity">Buah citrus 🍊</button><button data-goal="Skin Glow">Rasa berry 🍓</button><button data-goal="Energy">Energi ekstra ⚡</button></div>
+      <div id="quizResult"></div>
+    </section>
+
     <section class="modal history-modal" id="historyModal" role="dialog" aria-modal="true" aria-labelledby="historyTitle" aria-hidden="true">
-      <div class="modal-heading"><div><span class="eyebrow">YOUR JUICY JOURNEY</span><h2 id="historyTitle">Riwayat pesanan.</h2></div><button class="close-button" data-close aria-label="Tutup">×</button></div>
+      <div class="modal-heading"><div><span class="eyebrow">STATUS & RIWAYAT</span><h2 id="historyTitle">Lacak pesanan.</h2></div><button class="close-button" data-close aria-label="Tutup">×</button></div>
+      <form class="track-form" id="trackForm"><label for="trackOrderId">Masukkan nomor pesanan</label><div><input id="trackOrderId" placeholder="SS2026..." autocomplete="off"><button type="submit">Cek status</button></div><span id="trackMessage"></span></form>
       <div class="history-list" id="historyList"></div>
     </section>
 
     <section class="modal receipt-modal" id="receiptModal" role="dialog" aria-modal="true" aria-labelledby="receiptTitle" aria-hidden="true">
-      <div class="modal-heading receipt-top"><div><span class="eyebrow">THANK YOU, JUICE LOVER</span><h2 id="receiptTitle">Struk belanja.</h2></div><button class="close-button" data-close aria-label="Tutup">×</button></div>
+      <div class="modal-heading receipt-top"><div><span class="eyebrow">PESANAN DITERIMA</span><h2 id="receiptTitle">Terima kasih!</h2></div><button class="close-button" data-close aria-label="Tutup">×</button></div>
       <div id="receiptContent"></div>
-      <div class="receipt-actions"><button class="secondary-button" id="printReceipt">Cetak struk</button><button class="primary-button" data-close>Sip, makasih! <span>♡</span></button></div>
+      <div class="receipt-actions"><button class="secondary-button" id="printReceipt">Cetak struk</button><button class="primary-button" id="trackFromReceipt">Lacak pesanan <span>↗</span></button></div>
     </section>
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+    <div class="overlay" id="overlay"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
     <script src="app.js" defer></script>
